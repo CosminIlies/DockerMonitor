@@ -1,0 +1,52 @@
+/* Docker module styles for waybar */
+
+#custom-docker {
+    padding: 0 8px;
+}
+
+#custom-docker.running {
+    color: #a3be8c;
+}
+
+#custom-docker.stopped {
+    color: #ebcb8b;
+}
+
+#custom-docker.empty {
+    color: #565c70;
+}
+
+/* Hover effects */
+#custom-docker:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+/* Alternative styles - Nordic theme colors (uncomment if using) */
+/*
+#custom-docker.running {
+    color: #8FBCBB;
+}
+
+#custom-docker.stopped {
+    color: #D08770;
+}
+
+#custom-docker.empty {
+    color: #4C566A;
+}
+*/
+
+/* Catppuccin Mocha colors (uncomment if using) */
+/*
+#custom-docker.running {
+    color: #a6e3a1;
+}
+
+#custom-docker.stopped {
+    color: #fab387;
+}
+
+#custom-docker.empty {
+    color: #6c7086;
+}
+*/
